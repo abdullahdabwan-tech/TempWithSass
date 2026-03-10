@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="assests/css/all.min.css" />
+
+    <link rel="stylesheet" href="CSS/normalize.css" />
+    <link rel="stylesheet" href="CSS/master.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    /> -->
+  </head>
+  <body>
+    <div class="settings-box">
+      <div class="toggle-settings">
+        <i class="fa fa-gear"></i>
+      </div>
+      <div class="settings-container">
+        <div class="option-box">
+          <h4>Color</h4>
+          <ul class="color-list">
+            <li class="active" data-color="#ff9800"></li>
+            <li data-color="#e91e63"></li>
+            <li data-color="#009688"></li>
+            <li data-color="#03a9fa"></li>
+            <li data-color="#4caf50"></li>
+          </ul>
+        </div>
+        <div class="option-box">
+          <h4>Random backGround</h4>
+          <div class="random-bacokgrounds">
+            <span class="yes active" data-background="yes">Yes</span>
+            <span class="no" data-background="no">No</span>
+          </div>
+        </div>
+        <div class="option-box">
+          <h4>Show Bullets</h4>
+          <div class="bullets-option">
+            <span class="yes active" data-display="show">Yes</span>
+            <span class="no" data-display="hide">No</span>
+          </div>
+        </div>
+        <button class="reset-option">reset Option</button>
+      </div>
+    </div>
+    <div class="nav-bullets">
+      <div class="bullet" data-section=".about-us">
+        <div class="tooltip">About US</div>
+      </div>
+      <div class="bullet" data-section=".skills">
+        <div class="tooltip">Our Skills</div>
+      </div>
+      <div class="bullet" data-section=".gallery">
+        <div class="tooltip">Our gallery</div>
+      </div>
+      <div class="bullet" data-section=".timeline">
+        <div class="tooltip">Time Line</div>
+      </div>
+      <div class="bullet" data-section=".features">
+        <div class="tooltip">Features</div>
+      </div>
+    </div>
+    <!-- start landing -->
+    <div class="landing-page">
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="header-area">
+          <div class="logo">Specila Design</div>
+          <div class="links-container">
+            <ul class="links">
+              <li><a href="#" data-section=".about-us">About</a></li>
+              <li><a href="#" data-section=".skills">Skills</a></li>
+              <li><a href="#" data-section=".gallery">Gallery</a></li>
+              <li><a href="#" data-section=".timeline">Timeline</a></li>
+              <li><a href="#" data-section="..features">Features</a></li>
+              <li><a href="#" data-section=".testimonials">Testimonials</a></li>
+            </ul>
+            <button class="toggle-menu">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="introduction-text">
+          <h1>Weh are <span>Creative</span> Developer</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nisi sunt,
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nisi sunt,
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- end landing -->
+    <div class="container">
+      <div class="about-us">
+        <div class="info-box">
+          <h2>About Us</h2>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nisi, quos
+            aliquam! Quam dolorem, maiores ratione quidem doloremque, saepe,
+            fugit corrupti libero ea in eum quos omnis ad tenetur reiciendis
+            sequi.
+          </p>
+        </div>
+        <div class="image-box">
+          <img src="imgs/about-us.jpg" alt="" />
+        </div>
+      </div>
+    </div>
+    <div class="skills">
+      <div class="container">
+        <h2>Our skills</h2>
+        <div class="skill-box">
+          <div class="skill-name">HTML</div>
+          <div class="skill-progress">
+            <span data-progress="80%"></span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <div class="skill-name">CSS</div>
+          <div class="skill-progress">
+            <span data-progress="100%"></span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-progress">
+            <span data-progress="60%"></span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <div class="skill-name">Python</div>
+          <div class="skill-progress">
+            <span data-progress="90%"></span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <div class="skill-name">SqlServer</div>
+          <div class="skill-progress">
+            <span data-progress="95%"></span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <div class="skill-name">PHP</div>
+          <div class="skill-progress">
+            <span data-progress="95%"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="container">
+        <h2>Our gallery</h2>
+        <div class="image-box">
+          <img src="imgs/01.jpg" alt="Image One" />
+          <img src="imgs/02.jpg" alt="Image Two" />
+          <img src="imgs/03.jpg" alt="Image Three" />
+          <img src="imgs/04.jpg" alt="Image Four" />
+          <img src="imgs/05.jpg" alt="Image FIve" />
+          <img src="imgs/06.png" alt="" />
+          <img src="imgs/07.jpg" alt="" />
+          <img src="imgs/08.jpg" alt="" />
+          <img src="imgs/09.jpg" alt="" />
+          <img src="imgs/10.jpg" alt="" />
+        </div>
+      </div>
+    </div>
+    <div class="timeline">
+      <div class="container">
+        <div class="timeline-content">
+          <div class="year">2025</div>
+          <div class="left">
+            <div class="content">
+              <h3>Testing Head</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis
+                mollitia quas non quaerat odio. Quia provident cumque,
+                temporibus unde fugit facilis exercitationem. Ullam provident
+                atque ut consequatur. Excepturi, quaerat distinctio.
+              </p>
+            </div>
+          </div>
+          <div class="clearfix"></div>
+          <div class="right">
+            <div class="content">
+              <h3>Testing Head</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis
+                mollitia quas non quaerat odio. Quia provident cumque,
+                temporibus unde fugit facilis exercitationem. Ullam provident
+                atque ut consequatur. Excepturi, quaerat distinctio.
+              </p>
+            </div>
+          </div>
+          <div class="clearfix"></div>
+          <div class="year">2024</div>
+          <div class="left">
+            <div class="content">
+              <h3>Testing Head</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis
+                mollitia quas non quaerat odio. Quia provident cumque,
+                temporibus unde fugit facilis exercitationem. Ullam provident
+                atque ut consequatur. Excepturi, quaerat distinctio.
+              </p>
+            </div>
+          </div>
+          <div class="clearfix"></div>
+
+          <div class="right">
+            <div class="content">
+              <h3>Testing Head</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis
+                mollitia quas non quaerat odio. Quia provident cumque,
+                temporibus unde fugit facilis exercitationem. Ullam provident
+                atque ut consequatur. Excepturi, quaerat distinctio.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="features">
+      <h2>Our Features</h2>
+      <div class="container">
+        <div class="feat-box">
+          <img src="imgs/Icon_01.png" alt="" />
+          <h4>Development</h4>
+          <p>we are creative and have the appilt</p>
+        </div>
+        <div class="feat-box">
+          <img src="imgs/Icon_02.png" alt="" />
+          <h4>Development</h4>
+          <p>we are creative and have the appilt</p>
+        </div>
+        <div class="feat-box">
+          <img src="imgs/Icon_03.png" alt="" />
+          <h4>Development</h4>
+          <p>we are creative and have the appilt</p>
+        </div>
+        <div class="feat-box">
+          <img src="imgs/Icon_04.png" alt="" />
+          <h4>Development</h4>
+          <p>we are creative and have the appilt</p>
+        </div>
+        <div class="feat-box">
+          <img src="imgs/Icon_05.png" alt="" />
+          <h4>Development</h4>
+          <p>we are creative and have the appilt</p>
+        </div>
+        <div class="feat-box">
+          <img src="imgs/Icon_06.png" alt="" />
+          <h4>Development</h4>
+          <p>we are creative and have the appilt</p>
+        </div>
+        <div class="clearfix"></div>
+      </div>
+    </div>
+    <div class="testimonials">
+      <div class="container">
+        <h2>Testimonials</h2>
+        <div class="testi-content">
+          <div class="ts-box">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <div class="person-info">
+              <img src="https://placehold.co/80x80/bbbbbb/ddd" alt="" />
+              <h4>Ahemd ali</h4>
+              <p>CEO At Company</p>
+            </div>
+          </div>
+          <div class="ts-box">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <div class="person-info">
+              <img src="https://placehold.co/80x80/bbbbbb/eee" alt="" />
+              <h4>Ahemd ali</h4>
+              <p>CEO At Company</p>
+            </div>
+          </div>
+          <div class="ts-box">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <div class="person-info">
+              <img src="https://placehold.co/80x80/bbbbbb/ffffff" alt="" />
+              <h4>Ahemd ali</h4>
+              <p>CEO At Company</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact">
+      <div class="overlay"></div>
+      <div class="container">
+        <h2>Contact Us</h2>
+        <form action="">
+          <div class="left">
+            <input type="text " placeholder="Your Name" name="username" />
+            <input type="text " placeholder="Your Email" name="email" />
+            <input type="text " placeholder="Your Phone" name="phone" />
+            <input type="text " placeholder="Your Supject" name="supject" />
+          </div>
+          <div class="right">
+            <textarea name="message" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send" />
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="footer">Created with Abdullah</div>
+    <script src="JS/master.js"></script>
+  </body>
+</html>
